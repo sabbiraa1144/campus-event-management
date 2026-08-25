@@ -1,0 +1,168 @@
+﻿@model IEnumerable<event_management_system.Models.Notification>
+
+@{
+    ViewData["Title"] = "Notifications";
+
+    var user =
+        ViewBag.User as event_management_system.Models.User;
+}
+
+<div class="mb-4">
+
+    <a asp-controller="Home"
+       asp-action="Index"
+       class="btn btn-outline-secondary">
+        ← Back to Home
+    </a>
+
+</div>
+
+
+<div class="row justify-content-center">
+
+    <div class="col-md-9 col-lg-8">
+
+        <div class="card shadow-sm">
+
+            <div class="card-body p-4">
+
+                <div class="d-flex justify-content-between align-items-center mb-4">
+
+                    <div>
+
+                        <h2 class="mb-1">
+                            Notifications
+                        </h2>
+
+                        @if (user != null)
+                        {
+                            <p class="text-muted mb-0">
+                                Notifications for
+                                <strong>@user.FullName</strong>
+                            </p>
+                        }
+
+                    </div>
+
+                    <span class="badge bg-primary fs-6">
+                        @(Model?.Count() ?? 0)
+                    </span>
+
+                </div>
+
+
+                @if (TempData["ErrorMessage"] != null)
+                {
+                    <div class="alert alert-danger">
+                        @TempData["ErrorMessage"]
+                    </div>
+                }
+
+
+                @if (Model == null || !Model.Any())
+                {
+                    <div class="alert alert-info">
+
+                        <h5 class="alert-heading">
+                            No Notifications
+                        </h5>
+
+                        <p class="mb-0">
+                            You currently have no notifications.
+                        </p>
+
+                    </div>
+                }
+                else
+                {
+                    <div class="list-group">
+
+                        @foreach (var notification in Model)
+                        {
+                            <div class="list-group-item
+                                        @(notification.IsRead
+                                            ? ""
+                                            : "border-primary bg-light")">
+
+                                <div class="d-flex
+                                            justify-content-between
+                                            align-items-start">
+
+                                    <div class="me-3">
+
+                                        <div class="d-flex align-items-center mb-2">
+
+                                            @if (!notification.IsRead)
+                                            {
+                                                <span class="badge bg-primary me-2">
+                                                    New
+                                                </span>
+                                            }
+
+                                            <strong>
+                                                @notification.Type
+                                            </strong>
+
+                                        </div>
+
+                                        <p class="mb-2">
+                                            @notification.Message
+                                        </p>
+
+                                        <small class="text-muted">
+                                            @notification.CreatedAt.ToString(
+                                                "dd MMM yyyy, hh:mm tt")
+                                        </small>
+
+                                    </div>
+
+
+                                    <div>
+
+                                        @if (!notification.IsRead)
+                                        {
+                                            <form asp-controller="Notification"
+                                                  asp-action="MarkAsRead"
+                                                  method="post">
+
+                                                @Html.AntiForgeryToken()
+
+                                                <input type="hidden"
+                                                       name="notificationId"
+                                                       value="@notification.Id" />
+
+                                                <input type="hidden"
+                                                       name="userId"
+                                                       value="@(user?.Id ?? 1)" />
+
+                                                <button type="submit"
+                                                        class="btn btn-sm btn-outline-primary">
+                                                    Mark as Read
+                                                </button>
+
+                                            </form>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-success">
+                                                Read
+                                            </span>
+                                        }
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        }
+
+                    </div>
+                }
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

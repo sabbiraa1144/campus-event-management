@@ -1,0 +1,118 @@
+﻿@{
+    ViewData["Title"] = "Campus Event Management";
+    ViewData["IsHomePage"] = true;
+}
+
+<section class="hero-section">
+
+    <h1>
+        Campus Event Management System
+    </h1>
+
+    <p>
+        A simple platform to manage campus events,
+        registrations, resources and reservations.
+    </p>
+
+    <div>
+
+        <a asp-controller="Event"
+           asp-action="Index"
+           class="btn btn-primary btn-lg me-2">
+            View Events
+        </a>
+
+        <a asp-controller="Registration"
+           asp-action="Index"
+           class="btn btn-outline-light btn-lg">
+            Register for Event
+        </a>
+
+    </div>
+
+</section>
+
+
+<div class="row g-4 mt-4">
+
+    <!-- ============================= -->
+    <!-- EVENTS -->
+    <!-- ============================= -->
+
+    <div class="col-md-4">
+
+        <div class="feature-card">
+
+            <h3>
+                Events
+            </h3>
+
+            <p>
+                Create, update and manage campus events.
+            </p>
+
+            <a asp-controller="Event"
+               asp-action="Index"
+               class="btn btn-primary">
+                View Events
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- ============================= -->
+    <!-- REGISTRATIONS -->
+    <!-- ============================= -->
+
+    <div class="col-md-4">
+
+        <div class="feature-card">
+
+            <h3>
+                Registrations
+            </h3>
+
+            <p>
+                Register participants and manage event capacity.
+            </p>
+
+            <a asp-controller="Registration"
+               asp-action="Index"
+               class="btn btn-outline-primary">
+                Register
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- ============================= -->
+    <!-- RESOURCES -->
+    <!-- ============================= -->
+
+    <div class="col-md-4">
+
+        <div class="feature-card">
+
+            <h3>
+                Resources
+            </h3>
+
+            <p>
+                Manage campus resources and reservations.
+            </p>
+
+            <a asp-controller="Resource"
+               asp-action="Index"
+               class="btn btn-primary">
+                View Resources
+            </a>
+
+        </div>
+
+    </div>
+
+</div>

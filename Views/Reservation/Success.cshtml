@@ -1,0 +1,57 @@
+﻿@{
+    ViewData["Title"] = "Reservation Successful";
+
+    var resource =
+        ViewBag.Resource as event_management_system.Models.Resource;
+}
+
+<div class="row justify-content-center">
+
+    <div class="col-md-7 col-lg-6">
+
+        <div class="card shadow-sm text-center">
+
+            <div class="card-body p-5">
+
+                <div class="mb-3">
+                    <span class="badge bg-success fs-6">
+                        Reservation Confirmed
+                    </span>
+                </div>
+
+                <h1 class="mb-3">
+                    Reservation Successful
+                </h1>
+
+                @if (resource != null)
+                {
+                    <p class="text-muted">
+                        The resource
+                        <strong>@resource.Name</strong>
+                        has been successfully reserved.
+                    </p>
+                }
+
+                <div class="mt-4">
+
+                    <a asp-controller="Resource"
+                       asp-action="Index"
+                       class="btn btn-primary">
+                        View Resources
+                    </a>
+
+                    <a asp-controller="Home"
+                       asp-action="Index"
+                       class="btn btn-outline-secondary ms-2">
+                        Back to Home
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

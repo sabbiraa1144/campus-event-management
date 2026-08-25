@@ -1,0 +1,31 @@
+/Users/sabbir/Projects/campus event management system/campus event management system/bin/Debug/net7.0/appsettings.Development.json
+/Users/sabbir/Projects/campus event management system/campus event management system/bin/Debug/net7.0/appsettings.json
+/Users/sabbir/Projects/campus event management system/campus event management system/bin/Debug/net7.0/campus event management system.staticwebassets.runtime.json
+/Users/sabbir/Projects/campus event management system/campus event management system/bin/Debug/net7.0/campus event management system
+/Users/sabbir/Projects/campus event management system/campus event management system/bin/Debug/net7.0/campus event management system.deps.json
+/Users/sabbir/Projects/campus event management system/campus event management system/bin/Debug/net7.0/campus event management system.runtimeconfig.json
+/Users/sabbir/Projects/campus event management system/campus event management system/bin/Debug/net7.0/campus event management system.dll
+/Users/sabbir/Projects/campus event management system/campus event management system/bin/Debug/net7.0/campus event management system.pdb
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/campus event management system.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/campus event management system.AssemblyInfoInputs.cache
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/campus event management system.AssemblyInfo.cs
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/campus event management system.csproj.CoreCompileInputs.cache
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/campus event management system.MvcApplicationPartsAssemblyInfo.cache
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/campus event management system.RazorAssemblyInfo.cache
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/campus event management system.RazorAssemblyInfo.cs
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/staticwebassets.build.json
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/staticwebassets.development.json
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/scopedcss/bundle/campus event management system.styles.css
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/scopedcss/projectbundle/campus event management system.bundle.scp.css
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/campus event management system.dll
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/refint/campus event management system.dll
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/campus event management system.pdb
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/campus event management system.genruntimeconfig.cache
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/ref/campus event management system.dll
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/campus event management system.csproj.AssemblyReference.cache
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/staticwebassets/msbuild.campus event management system.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/staticwebassets/msbuild.build.campus event management system.props
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/staticwebassets/msbuild.buildMultiTargeting.campus event management system.props
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/staticwebassets/msbuild.buildTransitive.campus event management system.props
+/Users/sabbir/Projects/campus event management system/campus event management system/obj/Debug/net7.0/staticwebassets.pack.json

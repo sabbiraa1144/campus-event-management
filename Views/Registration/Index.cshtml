@@ -1,0 +1,79 @@
+﻿@model IEnumerable<event_management_system.Models.Event>
+
+@{
+    ViewData["Title"] = "Register for Event";
+}
+
+<div class="mb-4">
+    <a asp-controller="Home"
+       asp-action="Index"
+       class="btn btn-outline-secondary">
+        ← Back to Home
+    </a>
+</div>
+
+<div class="text-center mb-5">
+    <h1>Register for an Event</h1>
+
+    <p class="text-muted">
+        Select an event to register.
+    </p>
+</div>
+
+@if (Model == null || !Model.Any())
+{
+    <div class="alert alert-info">
+        No upcoming events are available for registration.
+    </div>
+}
+else
+{
+    <div class="row g-4">
+
+        @foreach (var item in Model)
+        {
+            <div class="col-md-6 col-lg-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            @item.Title
+                        </h5>
+
+                        <p class="text-muted">
+                            @item.Description
+                        </p>
+
+                        <p class="mb-1">
+                            <strong>Category:</strong>
+                            @item.Category
+                        </p>
+
+                        <p class="mb-1">
+                            <strong>Date:</strong>
+                            @item.EventDate.ToString("dd MMM yyyy")
+                        </p>
+
+                        <p class="mb-3">
+                            <strong>Capacity:</strong>
+                            @item.Capacity
+                        </p>
+
+                        <a asp-controller="Registration"
+                           asp-action="Create"
+                           asp-route-eventId="@item.Id"
+                           class="btn btn-primary">
+                            Register
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        }
+
+    </div>
+}
